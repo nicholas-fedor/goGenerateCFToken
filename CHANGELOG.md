@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/cloudflare/cloudflare-go/v7 to v7.16.0 by @renovate[bot] in [#1097](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1097)
 - Update step-security/harden-runner action to v2.24.0 by @renovate[bot] in [#1095](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1095)
 - Update module github.com/tidwall/gjson to v1.20.7 by @renovate[bot] in [#1093](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1093)
 - Update sigstore/cosign-installer action to v4.1.4 by @renovate[bot] in [#1091](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1091)
