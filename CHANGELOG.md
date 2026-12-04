@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/tidwall/sjson to v1.2.12 by @renovate[bot] in [#1106](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1106)
+- Update module github.com/tidwall/gjson to v1.21.2 by @renovate[bot] in [#1105](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1105)
 - Update alpine:3.25.0 docker digest to 6944791 by @renovate[bot] in [#1103](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1103)
 - Update alpine docker tag to v3.25.0 by @renovate[bot] in [#1101](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1101)
 - Update module github.com/tidwall/gjson to v1.21.0 by @renovate[bot] in [#1099](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1099)
