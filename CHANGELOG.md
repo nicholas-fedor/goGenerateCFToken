@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update go module directive to v1.27.5 by @renovate[bot] in [#1111](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1111)
+- Update golang:alpine docker digest to d2a2953 by @renovate[bot] in [#1110](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1110)
 - Update module github.com/tidwall/gjson to v1.21.3 by @renovate[bot] in [#1108](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1108)
 - Update module github.com/tidwall/sjson to v1.2.12 by @renovate[bot] in [#1106](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1106)
 - Update module github.com/tidwall/gjson to v1.21.2 by @renovate[bot] in [#1105](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1105)
