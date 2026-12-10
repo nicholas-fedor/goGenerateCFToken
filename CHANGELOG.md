@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module golang.org/x/term to v0.49.0 by @renovate[bot] in [#1118](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1118)
 - Update module golang.org/x/sys to v0.51.0 by @renovate[bot] in [#1117](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1117)
 - Update github/codeql-action action to v4.39.6 by @renovate[bot] in [#1115](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1115)
 - Update golang:alpine docker digest to cf2fc05 by @renovate[bot] in [#1113](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1113)
