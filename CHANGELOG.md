@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#1126](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1126)
+- Update github/codeql-action action to v4.39.7 by @renovate[bot] in [#1125](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1125)
 - Update golang:alpine docker digest to 116c17d by @renovate[bot] in [#1123](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1123)
 - Update module golang.org/x/text to v0.45.0 by @renovate[bot] in [#1121](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1121)
 - Update module golang.org/x/term to v0.49.0 by @renovate[bot] in [#1118](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1118)
