@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/stretchr/objx to v0.9.0 by @renovate[bot] in [#1131](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1131)
 - Update module github.com/zalando/go-keyring to v0.2.9 by @renovate[bot] in [#1129](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1129)
 - Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#1128](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1128)
 - Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#1126](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1126)
