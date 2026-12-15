@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/zalando/go-keyring to v0.2.9 by @renovate[bot] in [#1129](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1129)
+- Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#1128](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1128)
 - Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#1126](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1126)
 - Update github/codeql-action action to v4.39.7 by @renovate[bot] in [#1125](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1125)
 - Update golang:alpine docker digest to 116c17d by @renovate[bot] in [#1123](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1123)
