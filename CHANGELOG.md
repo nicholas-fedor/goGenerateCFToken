@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang:alpine docker digest to 5f45016 by @renovate[bot] in [#1137](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1137)
+- Update alpine:3.25.1 docker digest to deacde4 by @renovate[bot] in [#1136](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1136)
 - Update alpine docker tag to v3.25.1 by @renovate[bot] in [#1134](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1134)
 - Update golang:alpine docker digest to e721a25 by @renovate[bot] in [#1133](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1133)
 - Update module github.com/stretchr/objx to v0.9.0 by @renovate[bot] in [#1131](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1131)
