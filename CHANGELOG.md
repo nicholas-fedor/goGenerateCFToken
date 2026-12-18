@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update step-security/harden-runner action to v2.24.1 by @renovate[bot] in [#1141](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1141)
 - Update golang:alpine docker digest to 8a75a68 by @renovate[bot] in [#1139](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1139)
 - Update golang:alpine docker digest to 5f45016 by @renovate[bot] in [#1137](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1137)
 - Update alpine:3.25.1 docker digest to deacde4 by @renovate[bot] in [#1136](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1136)
