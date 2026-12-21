@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update securego/gosec action to v2.31.0 by @renovate[bot] in [#1146](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1146)
+- Update module github.com/tidwall/gjson to v1.22.0 by @renovate[bot] in [#1145](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1145)
 - Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#1143](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1143)
 - Update step-security/harden-runner action to v2.24.1 by @renovate[bot] in [#1141](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1141)
 - Update golang:alpine docker digest to 8a75a68 by @renovate[bot] in [#1139](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1139)
