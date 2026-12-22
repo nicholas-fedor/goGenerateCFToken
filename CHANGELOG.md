@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/tidwall/pretty to v1.3.2 by @renovate[bot] in [#1149](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1149)
 - Update module github.com/tidwall/match to v1.2.2 by @renovate[bot] in [#1148](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1148)
 - Update securego/gosec action to v2.31.0 by @renovate[bot] in [#1146](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1146)
 - Update module github.com/tidwall/gjson to v1.22.0 by @renovate[bot] in [#1145](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1145)
