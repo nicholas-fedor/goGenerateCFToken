@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update nicholas-fedor/go-proxy-pull-action action to v1.1.53 by @renovate[bot] in [#1155](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1155)
 - Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#1153](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1153)
 - Update module github.com/tidwall/gjson to v1.22.1 by @renovate[bot] in [#1152](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1152)
 - Update module github.com/tidwall/pretty to v1.3.2 by @renovate[bot] in [#1149](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1149)
