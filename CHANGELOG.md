@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update codecov/codecov-action action to v7.2.0 by @renovate[bot] in [#1157](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1157)
+
+## [2.0.5] - 2026-12-23
+
+### Chores
+
 - Update nicholas-fedor/go-proxy-pull-action action to v1.1.53 by @renovate[bot] in [#1155](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1155)
 - Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#1153](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1153)
 - Update module github.com/tidwall/gjson to v1.22.1 by @renovate[bot] in [#1152](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1152)
@@ -1103,7 +1109,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.4...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.5...HEAD)
+- [2.0.5](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.4...v2.0.5)
 - [2.0.4](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.3...v2.0.4)
 - [2.0.3](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.2...v2.0.3)
 - [2.0.2](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.1...v2.0.2)
