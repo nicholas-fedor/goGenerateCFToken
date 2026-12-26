@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/tidwall/gjson to v1.22.2 by @renovate[bot] in [#1161](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1161)
 - Update module github.com/tidwall/pretty to v1.4.0 by @renovate[bot] in [#1159](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1159)
 - Update codecov/codecov-action action to v7.2.0 by @renovate[bot] in [#1157](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1157)
 
