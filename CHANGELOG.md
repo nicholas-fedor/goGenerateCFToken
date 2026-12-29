@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#1168](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1168)
 - Update nicholas-fedor/actionlint-action action to v1.0.21 by @renovate[bot] in [#1166](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1166)
 - Update nicholas-fedor/govulncheck-action action to v1.1.4 by @renovate[bot] in [#1164](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1164)
 - Update module github.com/tidwall/gjson to v1.22.2 by @renovate[bot] in [#1161](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1161)
