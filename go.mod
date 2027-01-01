@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/adrg/xdg v0.5.3
 	github.com/cloudflare/cloudflare-go/v7 v7.16.0
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
 	github.com/stretchr/testify v1.12.1
