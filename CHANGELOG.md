@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Switch to install-cosign-action by @nicholas-fedor in [#1181](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1181)
+
+## [2.0.6] - 2027-01-02
+
 ### Chores
 
 - Bump copyright year to 2027 by @nicholas-fedor in [#1180](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1180)
@@ -1120,7 +1126,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.5...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.6...HEAD)
+- [2.0.6](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.5...v2.0.6)
 - [2.0.5](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.4...v2.0.5)
 - [2.0.4](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.3...v2.0.4)
 - [2.0.3](https://github.com/nicholas-fedor/goGenerateCFToken/compare/v2.0.2...v2.0.3)
