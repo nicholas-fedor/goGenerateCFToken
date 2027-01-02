@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Bump copyright year to 2027 by @nicholas-fedor in [#1180](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1180)
+- Update module github.com/rs/zerolog to v1.36.0 by @renovate[bot] in [#1177](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1177)
 - Update peter-evans/create-pull-request action to v8.1.6 by @renovate[bot] in [#1176](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1176)
 - Update module github.com/tidwall/gjson to v1.22.4 by @renovate[bot] in [#1174](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1174)
 - Update module github.com/tidwall/sjson to v1.2.14 by @renovate[bot] in [#1172](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1172)
