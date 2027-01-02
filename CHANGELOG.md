@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Switch to install-cosign-action by @nicholas-fedor in [#1181](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1181)
 
+### Chores
+
+- Update peter-evans/create-pull-request action to v8.1.7 by @renovate[bot] in [#1183](https://github.com/nicholas-fedor/goGenerateCFToken/pull/1183)
+
 ## [2.0.6] - 2027-01-02
 
 ### Chores
